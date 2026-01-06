@@ -1,2 +1,3 @@
-# photosynthesis-wavelength-analysis
-Computational modeling and visualization of photosynthetic rate under varying light wavelengths
+# Computational Modeling of Photosynthesis Response to Light Wavelength
+
+Run `python src/analysis.py` to generate figures and results.
